@@ -1,0 +1,122 @@
+{
+  "policy": {
+    "baseline_days": 3,
+    "min_increase_cents": 75,
+    "mad_multiplier": 3,
+    "currency": "USD"
+  },
+  "charges": [
+    {
+      "id": "synthetic-8-b",
+      "account": "sandbox",
+      "service": "object-storage",
+      "day": "2026-06-08",
+      "cents": 10
+    },
+    {
+      "id": "synthetic-8-a",
+      "account": "sandbox",
+      "service": "object-storage",
+      "day": "2026-06-08",
+      "cents": 90
+    },
+    {
+      "id": "synthetic-7-b",
+      "account": "sandbox",
+      "service": "object-storage",
+      "day": "2026-06-07",
+      "cents": 10
+    },
+    {
+      "id": "synthetic-7-a",
+      "account": "sandbox",
+      "service": "object-storage",
+      "day": "2026-06-07",
+      "cents": 90
+    },
+    {
+      "id": "synthetic-6-b",
+      "account": "sandbox",
+      "service": "object-storage",
+      "day": "2026-06-06",
+      "cents": 10
+    },
+    {
+      "id": "synthetic-6-a",
+      "account": "sandbox",
+      "service": "object-storage",
+      "day": "2026-06-06",
+      "cents": 100
+    },
+    {
+      "id": "synthetic-5-b",
+      "account": "sandbox",
+      "service": "object-storage",
+      "day": "2026-06-05",
+      "cents": 10
+    },
+    {
+      "id": "synthetic-5-a",
+      "account": "sandbox",
+      "service": "object-storage",
+      "day": "2026-06-05",
+      "cents": 410
+    },
+    {
+      "id": "synthetic-4-b",
+      "account": "sandbox",
+      "service": "object-storage",
+      "day": "2026-06-04",
+      "cents": 10
+    },
+    {
+      "id": "synthetic-4-a",
+      "account": "sandbox",
+      "service": "object-storage",
+      "day": "2026-06-04",
+      "cents": 390
+    },
+    {
+      "id": "synthetic-3-b",
+      "account": "sandbox",
+      "service": "object-storage",
+      "day": "2026-06-03",
+      "cents": 10
+    },
+    {
+      "id": "synthetic-3-a",
+      "account": "sandbox",
+      "service": "object-storage",
+      "day": "2026-06-03",
+      "cents": 90
+    },
+    {
+      "id": "synthetic-2-b",
+      "account": "sandbox",
+      "service": "object-storage",
+      "day": "2026-06-02",
+      "cents": 10
+    },
+    {
+      "id": "synthetic-2-a",
+      "account": "sandbox",
+      "service": "object-storage",
+      "day": "2026-06-02",
+      "cents": 100
+    },
+    {
+      "id": "synthetic-1-b",
+      "account": "sandbox",
+      "service": "object-storage",
+      "day": "2026-06-01",
+      "cents": 10
+    },
+    {
+      "id": "synthetic-1-a",
+      "account": "sandbox",
+      "service": "object-storage",
+      "day": "2026-06-01",
+      "cents": 90
+    }
+  ]
+}
